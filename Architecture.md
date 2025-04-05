@@ -2,4 +2,10 @@
 This section of the wiki discusses the technical requirements for <PROJECT_NAME>, what architectural options we have considered to deliver the project, a specific architecture which we will implement, and the reasoning behind the choice.
 ## Contents 
 # Architectural Options
+* Consider 3 different architecture options here. 
+* Don't need UML here. 
+* Justify our thinking. 
 # Chosen Architecture 
+* This is where the chosen architecture/s are outlined.
+* Need UML images here. 
+* Justify why the architecture option was chosen. 
