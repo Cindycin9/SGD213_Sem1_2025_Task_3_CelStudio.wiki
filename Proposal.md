@@ -1,14 +1,14 @@
 # Project Overview 
-* Write something here about what this page discusses. 
+* Write something here about what this page discusses.
 ## Design 
 ### Project Name 
-* Put the project name here. 
+2D Sidescroller Rhineheart
 ### Description
 * Description of the game being made and the client's desires. How are we satisfying the job they have asked us to do?
 ### Begin Date
-* Put the begin date here. 
+7th of April 2025 
 ### End Date 
-* Put the end date here.  
+1st of June 2025 
 # Justification
 ## Overview 
 ### Brief
