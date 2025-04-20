@@ -1,5 +1,5 @@
 # Project Overview 
-* Write something here about what this page discusses.
+This section summarises the project's purpose, scope, and overall goals. It outlines all relevant information regarding the project, from general information to key design decisions and intended outcomes that satisfy the requests of the client. 
 ## Design 
 ### Project Name 
 2D Sidescroller Rhineheart
