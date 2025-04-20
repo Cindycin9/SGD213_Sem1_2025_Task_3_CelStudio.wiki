@@ -4,7 +4,12 @@ This section summarises the project's purpose, scope, and overall goals. It outl
 ### Project Name 
 2D Sidescroller Rhineheart
 ### Description
-* Description of the game being made and the client's desires. How are we satisfying the job they have asked us to do?
+This project seeks to fulfil our clients' job request:
+> I'm looking for a simple 2D/3D sidescroller platformer game (2D sprites or 3D models - Must be sidescrolling). I want to focus on the art and I'm not so good with programming. I would need the game to be laid out in a way I could make levels, and enemies, control a player, and create pickups. I would like the player to be able to walk, run, jump, and be damaged. This would be very similar to the old-school Mario games! However, I want to put my art spin on it. 
+
+Ultimately, this project will be a 2D sidescroller, rather than 3D, as it better suits the team's strengths and time constraints. Functionality and the overall game feel will be similar to classic Mario, with variations in functionality added at the client's request. The client possesses minimal programming knowledge but desires to implement their custom art assets. To accommodate this, we as a team are responsible for all programming and technical implementation, ensuring that the project is as accessible and user-friendly from an asset integration and level design standpoint. We plan to design the project using tile sheets and clearly defined placeholder assets with dimensions marked on them. This allows the client to easily create their own assets according to scale and implement them without needing to modify any code. The project is being developed with flexibility in mind, enabling the client to design and build their own levels with minimal technical barriers. 
+
+Overall, our goal is to deliver a functional, customisable framework that meets all the clients' needs, allowing them to achieve their creative vision without needing to interact with any code.  
 ### Begin Date
 7th of April 2025 
 ### End Date 
