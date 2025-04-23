@@ -20,7 +20,14 @@ Overall, our goal is to deliver a functional, customisable framework that meets 
 * Outline what the client wants here in detail. 
 The client is seeking...
 ### Communication
-* This is where we put the questions to the client and their response. 
+Would you like the retro style side scroller like Super Mario Bros where the player movement is restricted and basic. Or would you like the modern side scroller where the player has more freedom with their movements, like Hollow knight?
+> I would say for this project I'm only really looking for basic movement like in the old-school Mario games. I'm not too sure what Hollow Knight is.
+
+Would you like us to implement a main menu, death screen and/or victory screen?
+> A simple start-screen that plays the level on any input will suffice. This would be similar to the death and victory. A simple text displaying "Game Over" and "You Win" with any input brining the game back to the start-screen. Although, the player should be able to die 3 times before a total game over. 
+
+Do you want a general UI overlay that displays player health and other relevant information?
+> If there's extra time I'd love to see UI displaying health and coin collection!  
 ## Justification 
 * Explain design decisions in regard to the information gathered from the client. 
 # Statement of Works 
