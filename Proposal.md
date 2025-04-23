@@ -24,7 +24,7 @@ Would you like the retro style side scroller like Super Mario Bros where the pla
 > I would say for this project I'm only really looking for basic movement like in the old-school Mario games. I'm not too sure what Hollow Knight is.
 
 Would you like us to implement a main menu, death screen and/or victory screen?
-> A simple start-screen that plays the level on any input will suffice. This would be similar to the death and victory. A simple text displaying "Game Over" and "You Win" with any input brining the game back to the start-screen. Although, the player should be able to die 3 times before a total game over. 
+> A simple start-screen that plays the level on any input will suffice. This would be similar to the death and victory. A simple text displaying "Game Over" and "You Win" with any input bringing the game back to the start-screen. Although, the player should be able to die 3 times before a total game over. 
 
 Do you want a general UI overlay that displays player health and other relevant information?
 > If there's extra time I'd love to see UI displaying health and coin collection!  
