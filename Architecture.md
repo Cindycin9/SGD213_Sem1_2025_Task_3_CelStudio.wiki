@@ -1,5 +1,5 @@
 ## Overview
-This section of the wiki discusses the technical requirements for <PROJECT_NAME>, what architectural options we have considered to deliver the project, a specific architecture which we will implement, and the reasoning behind the choice.
+This section of the wiki discusses the technical requirements for 2D Sidescroller Rhineheart, what architectural options we have considered to deliver the project, a specific architecture which we will implement, and the reasoning behind the choice.
 ## Contents 
 # Architectural Options
 * Consider 3 different architecture options here. 
