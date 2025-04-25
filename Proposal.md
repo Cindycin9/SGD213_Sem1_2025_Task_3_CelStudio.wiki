@@ -17,8 +17,15 @@ Overall, our goal is to deliver a functional, customisable framework that meets 
 # Justification
 ## Overview 
 ### Brief
-* Outline what the client wants here in detail. 
-The client is seeking...
+The client is seeking a 2D or 3D sidescroller that is similar to the classic Mario games. They require technical assistance with this project, as they wish to focus on the art and are not confident in programming. Furthermore, our client wishes for basic movement functionality to be included, which consists of walking, running, and jumping. They also desire the implementation of player damage, enemies, and pickups. This project will be created with accessibility in mind as the client wishes to be able to create their levels with ease and implement their art assets without the need to access code directly.
+
+**Systems to be implemented based on the job request:** 
+* Player movement - Walking, Running, Jumping. 
+* Player can be damaged - A player health system. 
+* Enemies
+* Pickups 
+
+In order to make the project more accessible for the client, we will be using tile sheets to build the levels, as this coincides with their desire to make the levels and gives them the freedom to include their own assets. Furthermore, to make overall asset inclusion easier, we will implement placeholder sprites/assets with dimensions marked on them for easier implementation on the client's end. 
 ### Communication
 Would you like the retro style side scroller like Super Mario Bros where the player movement is restricted and basic. Or would you like the modern side scroller where the player has more freedom with their movements, like Hollow knight?
 > I would say for this project I'm only really looking for basic movement like in the old-school Mario games. I'm not too sure what Hollow Knight is.
