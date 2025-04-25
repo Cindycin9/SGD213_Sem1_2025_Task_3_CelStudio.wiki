@@ -1,1 +1,1 @@
-Write a short intro here!!
+This GitHub Wiki outlines the technical specification of the project, 2D Sidescroller Rhineheart, per the job outline given by the client and additional communication with the client. 
