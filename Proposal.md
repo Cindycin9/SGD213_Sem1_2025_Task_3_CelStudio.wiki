@@ -34,16 +34,23 @@ Would you like us to implement a main menu, death screen and/or victory screen?
 > A simple start-screen that plays the level on any input will suffice. This would be similar to the death and victory. A simple text displaying "Game Over" and "You Win" with any input bringing the game back to the start-screen. Although, the player should be able to die 3 times before a total game over. 
 
 Do you want a general UI overlay that displays player health and other relevant information?
-> If there's extra time I'd love to see UI displaying health and coin collection!  
+> If there's extra time I'd love to see UI displaying health and coin collection! 
+
+Would you be interested in including power-ups as part of the collectable system? For example, features like super speed, double jump, or other power-ups, similar to those in Mario.
+>I'd be interested in having a system in-place for powerups.. Similar to the coin except it adjusts some values of the main character. Thank you for the questions! 
 ## Justification 
 * Explain design decisions in regard to the information gathered from the client. 
 # Statement of Works 
 ### Requirements 
-_e.g. needs the product in 5wks, gameplay should be fast paced, should be quick to restart etc._
 * This is where we put the requirements for the project. 
+* Implement player movement - sprint, walk, jump.
+* Implement player take damage. 
+* Implement pickups and powerups.
+* From submission of this technical specification the product needs to be produced in 4 weeks.   
 ### Expectations
-_e.g. project delivered on time, weekly updates on progress, communication with the client when difficulties encountered etc._
-* This is where we put expectations that the client has of us as a team and the project. 
+* Project delivered on time. 
+* Update client on progress. 
+* Communicate with the client when difficulties are encountered. 
 ### Assumptions
 _e.g. UI art doesn't need to be high quality etc._
 * Assumptions we are making that we either haven't asked the client/don't need to ask the client
