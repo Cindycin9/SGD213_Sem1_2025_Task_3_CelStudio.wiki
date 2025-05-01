@@ -37,7 +37,28 @@ Do you want a general UI overlay that displays player health and other relevant 
 > If there's extra time I'd love to see UI displaying health and coin collection! 
 
 Would you be interested in including power-ups as part of the collectable system? For example, features like super speed, double jump, or other power-ups, similar to those in Mario.
->I'd be interested in having a system in-place for powerups.. Similar to the coin except it adjusts some values of the main character. Thank you for the questions! 
+>I'd be interested in having a system in-place for powerups.. Similar to the coin except it adjusts some values of the main character. 
+
+Would you want the player to die instantly upon taking damage or have 5 lives which can be represented as hearts though the UI? 
+> Dying instantly and respawning would work fine here! Although, any extra work to add a health system will be appreciated. A second of invulnerability and a slight push back when damaged would work if you did go down this route. Although, I would scope for instant death depending on how much time you have. 
+
+Would you like environmental enemies that are stationary and/or physical enemies that have movement?
+> Both would be great. At least one patrolling enemy is what I'm envisioning. 
+
+Would you like the player to defeat enemies by attacking them with pickups? Or would you rather the player avoid enemies by manoeuvring the environment?
+> Similar to the retro Mario games, I'd like the player to be able to jump on some enemies to kill them. Although, jumping on hazards will kill the player instantly. 
+
+If you want a health system. Would you want the player to pickup hearts to restore their health?
+> Instant death works well here. Although, if you do add a health system with a heal pick-up that would be amazing to see. 
+
+If the player falls off the edge of a platform into the void, it results in instant death?
+> Yes that would be the idea. Respawning at the start when the player dies would be good. 
+
+If the player dies, will the player respawn at the start of the level, or are there checkpoints throughout?
+> Maybe one checkpoint in the middle to test?
+
+If the player falls off a platform, do they respawn at the beginning or at the last platform they fell from?
+> At the start or at a checkpoint if you have time to implement it. 
 ## Justification 
 * Explain design decisions in regard to the information gathered from the client. 
 # Statement of Works 
