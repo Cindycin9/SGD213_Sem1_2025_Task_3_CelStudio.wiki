@@ -96,14 +96,23 @@ Based on the communication with the client, there are additional systems and mec
 * Included temporary assets will have their dimensions displayed for easier art creation and integration. 
 * Does not require UI and assets to be of high quality visually. 
 # Milestones
-* Breakdown of phases of development, with estimated delivery times. In practice, if you were working on fixed price phases, you would also list expected payment after each phase.
+The table below breaks down the production pipeline to deliver this project to deliver this project by the deadline. 
 
-| Phase     | Completion Date |
-|-----------|:---------------:|
-| Prototype | Week 13         |
-* The above table is an example. 
+| Phase             | Completion Date |
+|-----------        |:---------------:|
+| Sprint 1          | Week 10         |
+| Sprint 2          | Week 11         |
+| Sprint 3          | Week 12         |
+| Quality Assurance | Week 12         |
+| Final Adjustments | Week 13         |
+| Ship Product      | Week 13         |
+
+To meet the client's expectations, each sprint will occur over one week for three weeks, with the fourth week being used to finalise and ship the product. Below is a more detailed overview of what each sprint will consist of. 
+* **Sprint 1** - The basic requirements of the project will be completed. These are the originally outlined requirements described in the job description. 
+* **Sprint 2** - Implement the additional agreed-upon mechanics and systems. With a focus on UI, Player Health, and Power-ups. 
+* **Sprint 3** - Implement all remaining additional mechanics and systems. Begin quality assurance, which involves playtesting and noting any changes that need to be made. 
 # Agreement
-Work will be completed to fit the provided Statement of Works; any work outside of this arrangement will be billed at our hourly rate or quoted separately.
+Work will be completed to fit the provided Statement of Works.
 ## Signatures 
 | Client Name | Date | Signature |
 |-------------|------|-----------|
