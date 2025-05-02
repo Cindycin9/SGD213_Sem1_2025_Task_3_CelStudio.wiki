@@ -2,9 +2,12 @@
 This section of the wiki discusses the technical requirements for 2D Sidescroller Rhineheart, what architectural options we have considered to deliver the project, a specific architecture which we will implement, and the reasoning behind the choice.
 ## Contents 
 # Architectural Options
-* Consider 3 different architecture options here. Component, Inheritance, Interface. Research the pros and cons of each approach. What type of projects do they work best in. How could they/or not work in our project?  
-* Don't need UML here. 
-* Justify our thinking. 
+### Component
+* Talk about the component architecture. Research the pros and cons. How could it work/or not work, in our project? Justify this thinking. 
+### Interface 
+* Talk about the interface architecture. Research the pros and cons. How could it work/or not work, in our project? Justify this thinking. 
+### Inheritance
+* Talk about the inheritance architecture. Research the pros and cons. How could it work/or not work, in our project? Justify this thinking. 
 # Chosen Architecture 
 * This is where the chosen architecture/s are outlined.
 * Need UML images here. 
