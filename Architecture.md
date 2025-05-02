@@ -21,3 +21,5 @@ Component-based architecture could work very well for this project, as it allows
 * This is where the chosen architecture/s are outlined.
 * Need UML images here. 
 * Justify why the architecture option was chosen. 
+
+For this project, a component-based architecture was selected as the primary structure due to the advantages it has with modular design. This design approach will make it easier for the client to use the project as they desire once we have delivered it. Furthermore, it is an architecture type that we as a team are more familiar with, which assists in streamlining and simplifying project development.  
