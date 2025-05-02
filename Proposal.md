@@ -52,28 +52,44 @@ If you want a health system. Would you want the player to pickup hearts to resto
 > Instant death works well here. Although, if you do add a health system with a heal pick-up that would be amazing to see. 
 
 If the player falls off the edge of a platform into the void, it results in instant death?
-> Yes that would be the idea. Respawning at the start when the player dies would be good. 
+> Yes, that would be the idea. Respawning at the start when the player dies would be good. 
 
 If the player dies, will the player respawn at the start of the level, or are there checkpoints throughout?
 > Maybe one checkpoint in the middle to test?
 
 If the player falls off a platform, do they respawn at the beginning or at the last platform they fell from?
-> At the start or at a checkpoint if you have time to implement it. 
+> At the start or at a checkpoint, if you have time to implement it. 
 ## Justification 
-* Explain design decisions in regard to the information gathered from the client. 
+Based on the communication with the client, there are additional systems and mechanics that we will plan to include in the project scope. These consist of: 
+
+* **UI** - Include a simple start menu, game over, and victory screen. Any input should bring the player back to the start screen. _If time allows: Implement peripheral UI for a player health bar and pickup counter._ 
+
+* **Powerup Collectables** - Implement a powerup pickup that alters (or adds) a particular attribute of the player. This pickup does not interact with other game objects. 
+
+* **Player Health System** - As a baseline, the player will have three lives, dying instantly upon taking damage. The game will end when all lives are exhausted. _If time allows: Implement a health system, whereby the player takes damage instead of being destroyed instantly. The player will gain a second of invulnerability as well as being pushed back slightly. In this system, the player will possess five lives, as this better balances the game. Having five lives will result in a better player experience in the event that the client creates complex levels._
+
+* **Enemy Types** - The project should include both environmental hazards and traditional enemies. We will implement a environment hazard such as spikes and one patrolling enemy. All attributes of these enemies will be available to change in the engine editor, so if the client desires more enemy diversity, they will be easy to duplicate and have their sprites and stats changed.
+
+* **Dealing Damage** - The player will deal damage by jumping on the enemy's head. However, no damage can be dealt to environmental hazards by the player. No power-ups will be included that can directly damage the enemy. 
+
+* **Checkpoints** - A checkpoint system will be included if time allows. Only one checkpoint per level, positioned about halfway through. 
+
+* **Respawn** - The player will either respawn at the start of the level or a checkpoint. In the event that the player falls off the map, the respawn mechanic will operate the same as taking damage. _If time allows: When the player falls off the map, they will respawn at their last location from which they fell. For example, if they fall off a platform, they will respawn on that platform._
+
+* **Health Pickup** - Provided that the Player Health System is implemented and time allows, the project will include health pickups. These will restore one instance of health to the player. There will be no overhealing. 
 # Statement of Works 
 ### Requirements 
-* This is where we put the requirements for the project. 
 * Implement player movement - sprint, walk, jump.
 * Implement player take damage. 
 * Implement pickups and powerups.
-* From submission of this technical specification the product needs to be produced in 4 weeks.   
+* From the submission of this technical specification, the product needs to be produced in 4 weeks.   
 ### Expectations
 * Project delivered on time. 
 * Update client on progress. 
 * Communicate with the client when difficulties are encountered. 
 ### Assumptions
 _e.g. UI art doesn't need to be high quality etc._
+* The pickups only affect the player character and do not influence the game environment or enemies. 
 * Assumptions we are making that we either haven't asked the client/don't need to ask the client
 # Milestones
 * Breakdown of phases of development, with estimated delivery times. In practice, if you were working on fixed price phases, you would also list expected payment after each phase.
