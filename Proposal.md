@@ -82,15 +82,19 @@ Based on the communication with the client, there are additional systems and mec
 * Implement player movement - sprint, walk, jump.
 * Implement player take damage. 
 * Implement pickups and powerups.
-* From the submission of this technical specification, the product needs to be produced in 4 weeks.   
+* From the submission of this technical specification, the product needs to be produced in 4 weeks. 
+* The project should be similar to classic Mario games. 
 ### Expectations
 * Project delivered on time. 
 * Update client on progress. 
 * Communicate with the client when difficulties are encountered. 
+* The project caters for the inclusion of art assets. 
+* Level creation is intuitive and straightforward. 
 ### Assumptions
-_e.g. UI art doesn't need to be high quality etc._
 * The pickups only affect the player character and do not influence the game environment or enemies. 
-* Assumptions we are making that we either haven't asked the client/don't need to ask the client
+* All relevant components and variables should be accessible in the editor. The client should have no need to access the code. 
+* Included temporary assets will have their dimensions displayed for easier art creation and integration. 
+* Does not require UI and assets to be of high quality visually. 
 # Milestones
 * Breakdown of phases of development, with estimated delivery times. In practice, if you were working on fixed price phases, you would also list expected payment after each phase.
 
