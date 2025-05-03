@@ -16,15 +16,16 @@ This section of the wiki discusses the constraints and risks for 2D Sidescroller
 * The completion of one task is a prerequisite for starting another.
 
 # Risks   
+
 **Coding issues**
-*
+* Risk of the code not working...
 
 **Poor Management**
-*
+* Risk of time management and organization not being properly managed...
 
 **Client miscommunication**
-*
+* Risk of miscommunication between the client and group. A way to mediate this would be to have regular checkups and clarification emails with the client.
 
 **Client disagreement**
-*
+* Risk of disagreement or unrealistic expectations from the client. This can be avoided by setting...
 
