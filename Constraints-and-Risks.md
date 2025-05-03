@@ -3,8 +3,11 @@ This section of the wiki discusses the constraints and risks for 2D Sidescroller
 ## Contents
 
 # Constraints 
-**Project time**
-* The deadlines for the project delivery has key milestones throughout its development. The amount of work in the different stages of development may constraint the set schedule that its due. 
+**Group Knowledge/Skills**
+* The groups technical knowledge and skills of Unity may be a constraint when coding, as some team members may not be as experienced as others. Therefore, the workload might be shifted to other team members to get deadlines completed.
+
+**Time management**
+* The deadlines for the project delivery has key milestones throughout its development. The amount of work in the different stages would need to be organized according to how much time is available, otherwise some work may be left incomplete.
 
 **Quality**
 * Depending on the amount of work and time set to complete each stage, the quality of the product may fluctuate. The quality of the product may not be up to standard because of the time constraint and technical factors.
