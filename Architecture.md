@@ -23,7 +23,7 @@ An interface is a collection of method signatures and properties. You can think 
 * Implementing the interface will be guaranteed to contain the methods contained in the interface.
 
 
-**Cons*
+**Cons**
 * Interfaces cannot be serialized, cluttering up the inspector.
 * Creates redundant code in classes that implement multiple interfaces since there is no implementation code.
 
