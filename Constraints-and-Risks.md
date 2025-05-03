@@ -18,10 +18,13 @@ This section of the wiki discusses the constraints and risks for 2D Sidescroller
 # Risks   
 **Coding issues**
 *
+
 **Poor Management**
 *
+
 **Client miscommunication**
 *
+
 **Client disagreement**
 *
 
