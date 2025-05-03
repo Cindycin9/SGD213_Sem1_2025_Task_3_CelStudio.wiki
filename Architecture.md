@@ -35,4 +35,5 @@ Interface-based architecture might be a useful tool for managing a collection of
 * Need UML images here. 
 * Justify why the architecture option was chosen. 
 
-For this project, a component-based architecture was selected as the primary structure due to the advantages it has with modular design. This design approach will make it easier for the client to use the project as they desire once we have delivered it. Furthermore, it is an architecture type that we as a team are more familiar with, which assists in streamlining and simplifying project development.  
+For this project, a component-based architecture was selected as the primary structure due to the advantages it has with modular design. This design approach will make it easier for the client to use the project as they desire once we have delivered it. Furthermore, it is an architecture type that we as a team are more familiar with, which assists in streamlining and simplifying project development. 
+As well as component-based architecture, the interface-based design will be employed where appropriate, particularly for defining common behaviours across different systems. This approach supports cleaner communication between systems and ensures consistent implementation of key gameplay features. 
