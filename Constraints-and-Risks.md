@@ -4,7 +4,8 @@ This section of the wiki discusses the constraints and risks for 2D Sidescroller
 
 # Constraints 
 **Project time**
-* Deadline...?
+* The deadlines for the project delivery 
+dictates the deadlines for project delivery and establishes key milestones throughout the development process. This also includes the project’s schedule and the time at which each part of the project should be completed, including final delivery. 
 
 **Quality**
 
