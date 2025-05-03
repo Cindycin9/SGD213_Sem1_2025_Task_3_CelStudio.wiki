@@ -1,5 +1,4 @@
 # Overview 
-This section of the wiki discusses the technical requirements for <PROJECT_NAME>, what architectural options we have considered to deliver the project, a specific architecture which we will implement, and the reasoning behind the choice.
-## Contents
+This section of the wiki discusses the constraints and risks for 2D Sidescroller Rhinehart. Furthermore, it will discuss the potential impact they could have on the project and approaches to mitigate or work around these complications. 
 # Constraints 
 # Risks   
