@@ -15,6 +15,18 @@ Component-based coding is an approach that uses modular parts, referred to as co
 Component-based architecture could work very well for this project, as it allows for flexibility. This architecture allows game objects to be composed of reusable components, such as movement, health, and collision detection. It provides flexibility when implementing separate behaviours for different characters or objects. It works well for a 2D side-scroller where many game objects share common functionality or traits, as it promotes code reuse. While it could lead to a large number of scripts, with the proper organisation and naming conventions, this potential complexity can be mitigated. Overall, component-based architecture is highly compatible with Unity and suits the needs of this 2D platformer project.    
 ## Interface 
 * Talk about the interface architecture. Research the pros and cons. How could it work/or not work, in our project? Justify this thinking. 
+Interface-based architecture 
+**Pros**
+* Can group together multiple project disparate types and treat's them the same way.
+* Enables the system and software's to work together seamlessly in the project without the use of tags or layers.
+* Maintains a component-based programming that enables code to be more manageable.
+* Implementing the interface will be guaranteed to contain the methods contained in the interface.
+
+
+**Cons*
+* Interfaces cannot be serialized, cluttering up the inspector.
+
+
 ## Inheritance
 * Talk about the inheritance architecture. Research the pros and cons. How could it work/or not work, in our project? Justify this thinking. 
 # Chosen Architecture 
