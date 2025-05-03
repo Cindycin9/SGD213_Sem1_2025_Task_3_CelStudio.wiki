@@ -4,14 +4,13 @@ This section of the wiki discusses the constraints and risks for 2D Sidescroller
 
 # Constraints 
 **Project time**
-* The deadlines for the project delivery 
-dictates the deadlines for project delivery and establishes key milestones throughout the development process. This also includes the project’s schedule and the time at which each part of the project should be completed, including final delivery. 
+* The deadlines for the project delivery has key milestones throughout its development. The amount of work in the different stages of development may constraint the set schedule that its due. 
 
 **Quality**
-
-**Organizational structure**
+* Depending on the amount of work and time set to complete each stage, the quality of the product may fluctuate. The quality of the product may not be up to standard because of the time constraint and technical factors.
 
 **Client expectations**
+* The client may not be satisfied with the quality of work done 
 
 **Technical aspects**
 
