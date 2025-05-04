@@ -113,12 +113,3 @@ To meet the client's expectations, each sprint will occur over one week for thre
 * **Sprint 3** - Implement all remaining additional mechanics and systems. Begin quality assurance, which involves playtesting and noting any changes that need to be made. 
 # Agreement
 Work will be completed to fit the provided Statement of Works.
-## Signatures 
-| Client Name | Date | Signature |
-|-------------|------|-----------|
-|             |      |           |
-
-| Team Rep | Date | Signature |
-|----------|------|-----------|
-|          |      |           |
-* Idk if this is necessary but it is on the example with a note that says _"If dealing in person, agreements should be signed so that additional work can be billed"_.
