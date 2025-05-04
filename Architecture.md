@@ -31,16 +31,16 @@ Interface-based architecture is a useful tool for managing a collection of metho
 ## Inheritance
 * Inheritance architecture, in the context of game design, is a coding structure where objects like characters and enemies share common features through a parent-child class system. This allows game developers to reuse code and new features more easily and organise game elements more effectively, making development faster and more manageable.
 For example, you might have a basic Enemy class with shared stuff like how fast they move or how much health they have. Then you can create other classes like Goblin or Dragon that automatically get those things but also have their unique attacks or powers.
-Pros of Inheritance:
-•	Less repetition – you don’t have to write the same code over and over.
-•	Cleaner code – everything’s organised nicely and easier to understand.
-•	Quick updates – changing one thing in the parent class updates it for all the others.
-•	Works well with shared logic – you can treat different enemies the same way in parts of the code.
-Cons of Inheritance:
-•	Too dependent – changing the parent can accidentally mess up the children.
-•	Not super flexible – doesn’t work great when characters need a random mix of abilities.
-•	Can get messy – big inheritance trees are hard to manage.
-•	Hard to mix behaviours – like flying + invisibility + swimming all in one character.
+**Pros of Inheritance:**
+*	Less repetition – you don’t have to write the same code over and over.
+*	Cleaner code – everything’s organised nicely and easier to understand.
+*	Quick updates – changing one thing in the parent class updates it for all the others.
+*	Works well with shared logic – you can treat different enemies the same way in parts of the code.
+**Cons of Inheritance:**
+*	Too dependent – changing the parent can accidentally mess up the children.
+*	Not super flexible – doesn’t work great when characters need a random mix of abilities.
+*	Can get messy – big inheritance trees are hard to manage.
+*	Hard to mix behaviours – like flying + invisibility + swimming all in one character.
 How This Fits Our Game
 If our game has clear character types, like different enemy classes or roles, inheritance makes things way easier. But if we want to mix and match powers or behaviours, it might not be the best option. In that case, we could use a component-based system instead, where characters are built from smaller, reusable parts.
 Conclusion
