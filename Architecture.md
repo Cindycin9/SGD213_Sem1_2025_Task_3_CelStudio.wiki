@@ -47,9 +47,10 @@ For example, you might have a basic Enemy class with shared stuff like how fast 
 
 
 
-How This Fits Our Game
+**How This Fits Our Game**
 If our game has clear character types, like different enemy classes or roles, inheritance makes things way easier. But if we want to mix and match powers or behaviours, it might not be the best option. In that case, we could use a component-based system instead, where characters are built from smaller, reusable parts.
-Conclusion
+
+**Conclusion**
 Inheritance is a solid way to keep game code neat and simple—if we don’t need too much variety. If our game has lots of ability combinations, we might need something more flexible.
 
 * https://cdn.discordapp.com/attachments/1354346354691936269/1368262283750408368/image.png?ex=6817950d&is=6816438d&hm=8fa3adb88ade0c737a2dada7b85739fded9519ca13f0878838c651b40c3e1a0c& 
