@@ -36,11 +36,14 @@ For example, you might have a basic Enemy class with shared stuff like how fast 
 *	Cleaner code – everything’s organised nicely and easier to understand.
 *	Quick updates – changing one thing in the parent class updates it for all the others.
 *	Works well with shared logic – you can treat different enemies the same way in parts of the code.
+
+
 **Cons of Inheritance:**
 *	Too dependent – changing the parent can accidentally mess up the children.
 *	Not super flexible – doesn’t work great when characters need a random mix of abilities.
 *	Can get messy – big inheritance trees are hard to manage.
 *	Hard to mix behaviours – like flying + invisibility + swimming all in one character.
+
 How This Fits Our Game
 If our game has clear character types, like different enemy classes or roles, inheritance makes things way easier. But if we want to mix and match powers or behaviours, it might not be the best option. In that case, we could use a component-based system instead, where characters are built from smaller, reusable parts.
 Conclusion
