@@ -29,8 +29,7 @@ Interface-base architecture utilizes a collection of method signatures and prope
 
 Interface-based architecture is a useful tool for managing a collection of method signatures and properties for this project, since it's easy to maintain. The Interface architecture allows a class or struct to implement an interface by using methods and properties which match the signatures declared by the interface. For example, you can Pickup Items and Open loot with a single check, or declare an interface like IDamageable, or PlayerHealh. This method works wonders for a 2D side-scroller as it provides a wide distribution of implementations that express the same interface. However, interface could lead to redundant code in classes that implement multiple interfaces since it has no implementation code. This can be easily avoided by using single purpose micro scripts. Therefore, the use of a Unity's interface-based architecture will most likely be used for this 2D platformer project.
 ## Inheritance
-Inheritance architecture, in the context of game design, is a coding structure where objects like characters and enemies share common features through a parent-child class system. This allows game developers to reuse code and new features more easily and organise game elements more effectively, making development faster and more manageable.
-For example, you might have a basic Enemy class with shared stuff like how fast they move or how much health they have. Then you can create other classes like Goblin or Dragon that automatically get those things but also have their unique attacks or powers.
+Inheritance architecture, in the context of game design, is a coding structure where objects like characters and enemies share common features through a parent-child class system. This allows game developers to reuse code and new features more easily and organise game elements more effectively, making development faster and more manageable. An example would be a basic character class with shared stuff in both its move speed and health. you can create other classes like an enemy class which will automatically have those elements.
 
 **Pros of Inheritance:**
 *	Less repetition – you don’t have to write the same code over and over.
@@ -41,19 +40,17 @@ For example, you might have a basic Enemy class with shared stuff like how fast 
 
 **Cons of Inheritance:**
 *	Too dependent – changing the parent can accidentally mess up the children.
-*	Not super flexible – doesn’t work great when characters need a random mix of abilities.
 *	Can get messy – big inheritance trees are hard to manage.
-*	Hard to mix behaviours – like flying + invisibility + swimming all in one character.
+*	Hard to mix behaviours - If we were to make the game more complicated it would be hard to mix multiple behaviours
 
 
 
 **How This Fits Our Game**
 
-If our game has clear character types, like different enemy classes or roles, inheritance makes things way easier. But if we want to mix and match powers or behaviours, it might not be the best option. In that case, we could use a component-based system instead, where characters are built from smaller, reusable parts.
-
+If our game has clear character types, like classes or roles, inheritance makes things way easier. But if we want to mix and match behaviours, it might not be the best option. In that case, we could use a component-based system instead, where characters are built from smaller, reusable parts.
 **Conclusion**
 
-Inheritance is a solid way to keep game code neat and simple—if we don’t need too much variety. If our game has lots of ability combinations, we might need something more flexible.
+Inheritance is a solid way to keep game code neat and simple—if we don’t need too much variety. If our game has lots of elements to attribute to characters/terrain, we might need something more flexible.
 
 # Chosen Architecture 
 
