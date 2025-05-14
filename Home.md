@@ -5,4 +5,4 @@ This GitHub Wiki outlines the technical specification of the project, 2D Sidescr
 
 * Emma Lusk -  1162348
 
-* Louis Owen-Rogers - 
+* Louis Owen-Rogers - 1234567
